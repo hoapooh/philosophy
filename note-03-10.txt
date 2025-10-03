@@ -1,0 +1,2 @@
+Chạy script "npm dev:all" trước để server hoạt động
+Chạy script "npm seed" để đẩy data vào chromadb
